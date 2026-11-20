@@ -1,0 +1,364 @@
+[
+  {
+    "id": "others-cogr",
+    "name": "COGR (Council on Governmental Relations)",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://www.cogr.edu/",
+    "type": "rss",
+    "url": "https://www.cogr.edu/rss.xml",
+    "params": {
+      "includeKeywords": [],
+      "excludeKeywords": [
+        "membership",
+        "brochure",
+        "trifold",
+        "job posting",
+        "career"
+      ],
+      "relatesTo": [
+        "priorities",
+        "whitehouse",
+        "uniform-guidance",
+        "agency-notices"
+      ],
+      "noAi": true
+    },
+    "maxItems": 8,
+    "cors": true,
+    "terms": "Footer: 'Copyright 2026 COGR. All Rights Reserved'; no separate terms-of-use page found (only /privacy-policy). robots.txt allows * and declares Content-Signal search=yes, ai-train=no, use=reference; blocks named AI crawlers (ClaudeBot, GPTBot, etc.). Headline+excerpt+link fits 'search=yes'; its definition of search excludes AI-generated summaries and ai-input is unspecified, so keep COGR items out of any AI synthesis or label it clearly. Parser note: feed XML is malformed today (raw <span> email-obfuscation inside escaped description, ~line 454) so strict XML parsers fail; needs a lenient/regex fallback.",
+    "enabled": true
+  },
+  {
+    "id": "others-aplu",
+    "name": "APLU (Association of Public and Land-grant Universities)",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://www.aplu.org/",
+    "type": "rss",
+    "url": "https://www.aplu.org/feed/",
+    "params": {
+      "includeKeywords": [
+        "washington update",
+        "federal",
+        "research",
+        "NIH",
+        "NSF",
+        "USDA",
+        "indirect",
+        "F&A",
+        "OMB",
+        "grant",
+        "executive order",
+        "appropriations",
+        "budget",
+        "research security",
+        "comments",
+        "response to"
+      ],
+      "excludeKeywords": [
+        "teaching awards",
+        "student success",
+        "affordability",
+        "student debt",
+        "member spotlight",
+        "annual meeting"
+      ],
+      "relatesTo": [
+        "priorities",
+        "whitehouse"
+      ]
+    },
+    "maxItems": 8,
+    "cors": false,
+    "terms": "WordPress feed linked from site head. Footer: '(c) The Association of Public and Land-grant Universities - APLU'; no terms-of-use page linked; privacy policy only. robots.txt has no blanket disallow for *. Headline/excerpt/link use looks fine.",
+    "enabled": true
+  },
+  {
+    "id": "others-nih-extramural-nexus",
+    "name": "NIH Extramural Nexus",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://grants.nih.gov/news-events/nih-extramural-nexus-news",
+    "type": "rss",
+    "url": "https://grants.nih.gov/news-events/nih-extramural-nexus-news/rss-feed",
+    "params": {
+      "includeKeywords": [],
+      "excludeKeywords": [
+        "serve as an nih peer reviewer",
+        "inside extramural at"
+      ],
+      "relatesTo": [
+        "agency-notices",
+        "priorities"
+      ]
+    },
+    "maxItems": 8,
+    "cors": false,
+    "terms": "Official NIH (US government) blog; feed listed on NIH 'Email Updates and RSS Feeds' page. US federal works are generally public domain. robots.txt only disallows Drupal system paths. May overlap with the federal NIH sources another worker is adding; de-duplicate by link.",
+    "enabled": true
+  },
+  {
+    "id": "others-aip-fyi",
+    "name": "FYI: Science Policy News from AIP",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://www.aip.org/fyi",
+    "type": "rss",
+    "url": "https://www.aip.org/fyi.rss",
+    "params": {
+      "includeKeywords": [
+        "NSF",
+        "NIH",
+        "DOE",
+        "NASA",
+        "NIST",
+        "OSTP",
+        "OMB",
+        "White House",
+        "budget",
+        "appropriations",
+        "funding",
+        "grant",
+        "indirect",
+        "research security",
+        "executive order",
+        "Congress",
+        "Senate",
+        "House",
+        "agency"
+      ],
+      "excludeKeywords": [
+        "webinar",
+        "job",
+        "fellowship application"
+      ],
+      "relatesTo": [
+        "priorities",
+        "whitehouse"
+      ]
+    },
+    "maxItems": 8,
+    "cors": false,
+    "terms": "Feed advertised in page head. Footer '(c) 2026 American Institute of Physics'; terms link points to publishing.aip.org/terms-of-use/, which sits behind a Cloudflare bot challenge and could not be read. aip.org robots.txt does not block /fyi or the feed. Headline/excerpt/link looks low-risk; re-check terms by hand before relying on it.",
+    "enabled": true
+  },
+  {
+    "id": "others-ncura",
+    "name": "NCURA (National Council of University Research Administrators)",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://www.ncura.edu/",
+    "type": "static",
+    "url": "https://www.ncura.edu/",
+    "params": {
+      "includeKeywords": [],
+      "excludeKeywords": [],
+      "relatesTo": [
+        "uniform-guidance",
+        "agency-notices"
+      ]
+    },
+    "maxItems": 8,
+    "cors": null,
+    "terms": "No public RSS/Atom feed found. The 'Changing Federal Landscape' Collaborate community and podcasts need a member or non-member login. Terms of Use (ncura.edu/terms.aspx) is standard boilerplate ('(c) 2026 NCURA. All rights reserved'; no unlawful/prohibited use); robots.txt allows * with crawl-delay for some bots. Link-only card.",
+    "enabled": true
+  },
+  {
+    "id": "others-srai",
+    "name": "SRAI (Society of Research Administrators International)",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://www.srainternational.org/home",
+    "type": "static",
+    "url": "https://www.srainternational.org/home",
+    "params": {
+      "includeKeywords": [],
+      "excludeKeywords": [],
+      "relatesTo": [
+        "uniform-guidance",
+        "agency-notices"
+      ]
+    },
+    "maxItems": 8,
+    "cors": null,
+    "terms": "Higher Logic member site; no public news feed found (the 'read-catalyst' link returns Page Not Found). robots.txt disallows /*/RSS and /HigherLogic/. Only a privacy statement is linked, no terms-of-use page. Link-only card.",
+    "enabled": true
+  },
+  {
+    "id": "others-nordp",
+    "name": "NORDP (National Organization of Research Development Professionals)",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://www.nordp.org/",
+    "type": "static",
+    "url": "https://www.nordp.org/",
+    "params": {
+      "includeKeywords": [],
+      "excludeKeywords": [],
+      "relatesTo": [
+        "priorities"
+      ]
+    },
+    "maxItems": 8,
+    "cors": null,
+    "terms": "Every automated request (homepage, /feed/, robots.txt) got HTTP 403 plus a Cloudflare bot challenge, so no feed, terms, or robots could be read. Link-only card; check by hand in a browser.",
+    "enabled": true
+  },
+  {
+    "id": "others-report-on-research-compliance",
+    "name": "Report on Research Compliance (HCCA)",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://www.hcca-info.org/RRC",
+    "type": "static",
+    "url": "https://www.hcca-info.org/RRC",
+    "params": {
+      "includeKeywords": [],
+      "excludeKeywords": [],
+      "relatesTo": [
+        "agency-notices",
+        "uniform-guidance"
+      ],
+      "noAi": true
+    },
+    "maxItems": 8,
+    "cors": null,
+    "terms": "Paid subscription newsletter from the Health Care Compliance Association; archives sit on its subscriber platform. The issue masthead says not to forward or post content without permission. hcca-info.org returns a Cloudflare bot challenge (403) to automated requests. Link-only card; never pull or synthesise its content.",
+    "enabled": true
+  },
+  {
+    "id": "others-fdp",
+    "name": "Federal Demonstration Partnership (FDP)",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://thefdp.org/",
+    "type": "static",
+    "url": "https://thefdp.org/",
+    "params": {
+      "includeKeywords": [],
+      "excludeKeywords": [],
+      "relatesTo": [
+        "uniform-guidance",
+        "agency-notices"
+      ]
+    },
+    "maxItems": 8,
+    "cors": null,
+    "terms": "WordPress site. /feed/ responds but has 0 items (last build 26 Oct 2026), and wp-json posts returns []; updates are posted as pages. Footer '(c) 2026 The Federal Demonstration Partnership'; robots.txt allows *. Link-only for now; switch to rss (https://thefdp.org/feed/) if posts start appearing.",
+    "enabled": true
+  },
+  {
+    "id": "others-aaas-science-policy",
+    "name": "AAAS - Shaping Science Policy",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://www.aaas.org/focus-areas/shaping-science-policy",
+    "type": "static",
+    "url": "https://www.aaas.org/focus-areas/shaping-science-policy",
+    "params": {
+      "includeKeywords": [],
+      "excludeKeywords": [],
+      "relatesTo": [
+        "priorities"
+      ]
+    },
+    "maxItems": 8,
+    "cors": null,
+    "terms": "No working RSS found (/rss.xml and /news/rss.xml redirect to HTML pages). Footer '(c) 2026 American Association for the Advancement of Science' with Terms of Use link; robots.txt blocks a long list of AI/SEO crawlers by name. Link-only card. A related page is the FY 2027 R&D Appropriations Dashboard (https://www.aaas.org/news/fy-2027-rd-appropriations-dashboard).",
+    "enabled": true
+  },
+  {
+    "id": "others-aau",
+    "name": "AAU (Association of American Universities)",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://www.aau.edu/",
+    "type": "static",
+    "url": "https://www.aau.edu/",
+    "params": {
+      "includeKeywords": [],
+      "excludeKeywords": [],
+      "relatesTo": [
+        "priorities",
+        "whitehouse"
+      ],
+      "noAi": true
+    },
+    "maxItems": 8,
+    "cors": null,
+    "terms": "Homepage, /newsroom and /rss.xml all return a Cloudflare 'Attention Required' block (403) to automated requests. robots.txt (readable) blocks GPTBot, ClaudeBot, Google-Extended, PerplexityBot, CCBot. Link-only; content could not be checked, so look at it by hand.",
+    "enabled": true
+  },
+  {
+    "id": "others-science-news",
+    "name": "Science (AAAS) - Latest News",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://www.science.org/",
+    "type": "rss",
+    "url": "https://www.science.org/rss/news_current.xml",
+    "params": {
+      "includeKeywords": [
+        "NIH",
+        "NSF",
+        "federal",
+        "funding",
+        "grant",
+        "indirect",
+        "Trump",
+        "White House",
+        "budget",
+        "Congress",
+        "research security",
+        "policy",
+        "agency"
+      ],
+      "excludeKeywords": [],
+      "relatesTo": [
+        "priorities",
+        "whitehouse"
+      ]
+    },
+    "maxItems": 8,
+    "cors": false,
+    "terms": "Disabled for two reasons. (1) The feed is RSS 1.0/RDF (rdf:RDF root, items outside channel, dc:date values broken across lines), not RSS 2.0/Atom. (2) science.org article pages return a Cloudflare 403 to automated requests, so its terms could not be read. robots.txt does not disallow /rss for *. Mostly general science news. Enable only if the parser handles RDF and someone checks the terms by hand.",
+    "enabled": false
+  },
+  {
+    "id": "others-inside-higher-ed",
+    "name": "Inside Higher Ed",
+    "section": "others",
+    "agency": null,
+    "homepage": "https://www.insidehighered.com/",
+    "type": "rss",
+    "url": "https://www.insidehighered.com/rss.xml",
+    "params": {
+      "includeKeywords": [
+        "research",
+        "NIH",
+        "NSF",
+        "indirect",
+        "federal funding",
+        "grant",
+        "Trump",
+        "executive order",
+        "OMB",
+        "research security"
+      ],
+      "excludeKeywords": [
+        "opinion",
+        "job",
+        "admissions"
+      ],
+      "relatesTo": [
+        "priorities",
+        "whitehouse"
+      ]
+    },
+    "maxItems": 8,
+    "cors": false,
+    "terms": "Disabled. Terms of Service (insidehighered.com/terms-of-service) prohibit 'using automated systems (e.g., bots, spiders) to access the Service' and 'scraping'. Rights & Permissions page welcomes links but syndication needs permission (permissions@insidehighered.com). Parser note: feed uses the undefined XML entity &nbsp;, so strict parsers fail.",
+    "enabled": false
+  }
+]

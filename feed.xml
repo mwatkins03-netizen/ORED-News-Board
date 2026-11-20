@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ORED Federal Funding Newsboard</title>
+  <subtitle>Newly seen federal funding guidance items (University of Mississippi ORED)</subtitle>
+  <id>urn:ored-newsboard:feed</id>
+  <updated>2026-11-20T21:17:34Z</updated>
+  <link rel="self" href="feed.xml"/>
+  <link rel="alternate" type="text/html" href="./"/>
+  <generator>ored-newsboard refresh.py</generator>
+  <entry>
+    <title>Notice of Intent To Renew a Previously Approved Information Collection</title>
+    <link href="https://www.federalregister.gov/documents/2026/10/26/2026-21724/notice-of-intent-to-renew-a-previously-approved-information-collection"/>
+    <id>urn:ored-newsboard:fr-2026-21724</id>
+    <updated>2026-11-20T19:57:34Z</updated>
+    <published>2026-10-26T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>Federal Register — USDA NIFA &amp; ARS notices (grant forms and reporting)</name></author>
+    <summary>In accordance with the Paperwork Reduction Act of 1995 and Office of Management and Budget (OMB) regulations, this notice announces the National Institute of Food and Agriculture&#x27;s (NIFA) intention to renew a previously approved information collection entitled Children, Youth, and Families at Risk (CYFAR) Year End Report.</summary>
+  </entry>
+  <entry>
+    <title>Notice of Intent To Extend and Revise a Previously Approved Information Collection</title>
+    <link href="https://www.federalregister.gov/documents/2026/06/23/2026-12647/notice-of-intent-to-extend-and-revise-a-previously-approved-information-collection"/>
+    <id>urn:ored-newsboard:fr-2026-12647</id>
+    <updated>2026-11-20T19:57:34Z</updated>
+    <published>2026-06-23T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>Federal Register — USDA NIFA &amp; ARS notices (grant forms and reporting)</name></author>
+    <summary>In accordance with the Paperwork Reduction Act of 1995 and Office of Management and Budget (OMB) regulations), this notice announces the National Institute of Food and Agriculture&#x27;s (NIFA) intention to extend and revise a previously approved information collection, entitled Small Business Innovation Research (SBIR) Funding Agreement Certifications.</summary>
+  </entry>
+  <entry>
+    <title>Notice of Intent To Revise a Currently Approved Information Collection</title>
+    <link href="https://www.federalregister.gov/documents/2026/06/22/2026-12477/notice-of-intent-to-revise-a-currently-approved-information-collection"/>
+    <id>urn:ored-newsboard:fr-2026-12477</id>
+    <updated>2026-11-20T19:57:34Z</updated>
+    <published>2026-06-22T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>Federal Register — USDA NIFA &amp; ARS notices (grant forms and reporting)</name></author>
+    <summary>In accordance with the Paperwork Reduction Act of 1995 and Office of Management and Budget (OMB) regulations, this notice announces the National Institute of Food and Agriculture&#x27;s (NIFA) intention to request a revision of collection titled Veterinary Medicine Loan Repayment Program (VMLRP).</summary>
+  </entry>
+  <entry>
+    <title>Notice of Request for Information (RFI) on the Industrial Technology Capital Connector</title>
+    <link href="https://www.federalregister.gov/documents/2026/05/15/2026-09787/notice-of-request-for-information-rfi-on-the-industrial-technology-capital-connector"/>
+    <id>urn:ored-newsboard:fr-2026-09787</id>
+    <updated>2026-11-20T19:56:19Z</updated>
+    <published>2026-05-15T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>Federal Register — DOE financial-assistance &amp; research notices</name></author>
+    <summary>The U.S. Department of Energy (DOE) invites public comment on its Request for Information (RFI) number DE-FOA-0003573 regarding the Industrial Technology Capital Connector (ITCC), a partnering program to connect private sector capital interested in early-stage industrial technologies with ITO-supported technology developers.</summary>
+  </entry>
+  <entry>
+    <title>Summary Feedback and Interim Next Steps for NIH-Supported Research Involving Laboratory Cephalopods</title>
+    <link href="https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/11/summary-feedback-and-interim-next-steps-for-nih-supported-research-involving-laboratory-cephalopods"/>
+    <id>urn:ored-newsboard:rss-others-nih-extramural-nexus-961fd2d2a042</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-20T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>NIH Extramural Nexus</name></author>
+    <summary>In 2023, NIH sought public feedback on Proposed Guidance to Assured Institutions on Cephalopod Care and Use (NOT-OD-23-176). Since then, we have thoughtfully considered each response and shared the summary of that input on our Cephalopods in Research page.</summary>
+  </entry>
+  <entry>
+    <title>COGR&#x27;s November 2026 Update</title>
+    <link href="https://www.cogr.edu/blog/cogrs-november-2026-update"/>
+    <id>urn:ored-newsboard:rss-others-cogr-29c3cff724de</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-20T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>COGR (Council on Governmental Relations)</name></author>
+    <summary>COGR&#x27;s November 2026 Update trusso Fri, 11/20/2026 - 11:30 Financial Management &amp; Compliance Science &amp; Security Research Compliance November 2026 Update Final_3.pdf View Display Date Nov 20, 2026 Hide Related Content Off Content Type COGR Update</summary>
+  </entry>
+  <entry>
+    <title>HIV/AIDS Clinical Trials Network Clinical Trials Units (UM1 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/361821"/>
+    <id>urn:ored-newsboard:grants-361821</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-20T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — NIH forecasted &amp; posted opportunities</name></author>
+    <summary>The purpose of this notice of funding opportunity (NOFO) is to support HIV/AIDS Clinical Trials Network Clinical Trials Units (CTUs). CTUs will provide the infrastructure, as well as the scientific and administrative expertise to conduct clinical studies developed by NIH HIV/AIDS Clinical Trials Networks to advance research in the prevention and treatment of HIV and HIV-associated diseases. CTUs will participate in multiple clinical research studies, accessing relevant populations most heavily impacted by the HIV/AIDS epidemic and studies of highest priority to NIH.</summary>
+  </entry>
+  <entry>
+    <title>HIV/AIDS Clinical Trials Network Laboratory Centers (UM1 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/361820"/>
+    <id>urn:ored-newsboard:grants-361820</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-20T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — NIH forecasted &amp; posted opportunities</name></author>
+    <summary>The purpose of the notice of funding opportunity (NOFO) is to support HIV/AIDS Clinical Trials Network Laboratory Centers (LCs). The LCs will provide a framework for laboratory leadership, structure and activities that contribute to the HIV/AIDS Clinical Trials Networks research agendas and execute the laboratory component of Network trials, in compliance with applicable regulatory standards.</summary>
+  </entry>
+  <entry>
+    <title>HIV/AIDS Clinical Trials Network Statistical and Data Management Centers (UM1 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/361816"/>
+    <id>urn:ored-newsboard:grants-361816</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-20T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — NIH forecasted &amp; posted opportunities</name></author>
+    <summary>The purpose of this notice of funding opportunity (NOFO) is to support HIV/AIDS Clinical Trials Network Statistical and Data Management Centers (SDMCs). The SDMCs will be responsible for the statistical and data management leadership and coordination critical to the HIV/AIDS Clinical Trials Networks.</summary>
+  </entry>
+  <entry>
+    <title>HIV/AIDS Clinical Trials Network Leadership and Operations Centers (UM1 Clinical Trial Required)</title>
+    <link href="https://www.grants.gov/search-results-detail/361815"/>
+    <id>urn:ored-newsboard:grants-361815</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-20T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — NIH forecasted &amp; posted opportunities</name></author>
+    <summary>The purpose of this notice of funding opportunity (NOFO) is to support HIV/AIDS Clinical Trials Network Leadership and Operations Centers (LOCs). Each LOC will oversee research prioritization, planning, and conduct of studies in a HIV/AIDS Clinical Trials Network to advance research in the prevention and treatment of HIV and HIV-associated diseases.</summary>
+  </entry>
+  <entry>
+    <title>Foundational Research in Robotics (FRR)</title>
+    <link href="https://www.grants.gov/search-results-detail/364294"/>
+    <id>urn:ored-newsboard:grants-364294</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-19T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — NSF forecasted &amp; posted opportunities</name></author>
+    <summary>Advances in robotics directly contribute to the nation&#x27;s long-term reindustrialization, competitiveness and security, as robotics is increasingly a major driver of productivity across a range of economic sectors such as manufacturing, logistics, transportation, defense, and healthcare. These general-purpose autonomous systems are capable of dexterous manipulation, mobility, and reliable operation in real-world environments. The NSF Foundational Research in Robotics (FRR) program supports early-stage research that advances the science of robotics. In the context of NSF FRR, robotics is defined…</summary>
+  </entry>
+  <entry>
+    <title>New FAQs Available on Properly Acknowledging Foreign Collaborations and Components</title>
+    <link href="https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/11/new-faqs-available-on-properly-acknowledging-foreign-collaborations-and-components"/>
+    <id>urn:ored-newsboard:rss-others-nih-extramural-nexus-13de2e1bf039</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-18T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>NIH Extramural Nexus</name></author>
+    <summary>In June, we shared reminders about how to properly acknowledge foreign components in NIH grant applications, progress reports, and manuscripts resulting from NIH awards (NOT-OD-26-084). Since then, we recently published new FAQs on Foreign Collaborations and Components to provide answers to some…</summary>
+  </entry>
+  <entry>
+    <title>Trump Administration Blocked from Ending ‘Duration of Status’ Immigration Policy</title>
+    <link href="https://www.aip.org/fyi/trump-administration-blocked-from-ending-duration-of-status-immigration-policy"/>
+    <id>urn:ored-newsboard:rss-others-aip-fyi-1adc20fa1e0c</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-18T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>FYI: Science Policy News from AIP</name></author>
+    <summary>“DHS is seeking to prevent or discourage the very activity — providing educational opportunities for foreign students in the United States — that Congress sought to permit and encourage,” a federal judge ruled.</summary>
+  </entry>
+  <entry>
+    <title>Single Source Competition for Biostatistical and Coordinating Center Renewal of the NIDDK CLEAR Study Consortium (Closed-Loop and Education for Hypoglycemia Awareness Restoration) (U24- Resource-Related Research Project, Cooperative Agreements)</title>
+    <link href="https://www.grants.gov/search-results-detail/364279"/>
+    <id>urn:ored-newsboard:grants-364279</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-18T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — NIH forecasted &amp; posted opportunities</name></author>
+    <summary>This NOFO invites a single source application for the continuation of the Biostatistics and Coordinating Center (BCC) at Pennsylvania State University-Hershey Medical Center during a 3-year continuation of the CLEAR (Closed Loop and Education for Hypglycemia Awareness Restoration) Study Consortium. This BCC team has provided extensive logistical and statistical support for the CLEAR-Study Consortium since its inception in FY2022. The continuation/ renewal of the CLEAR Study Consortium is for the period of January 2028-December 2030. The BCC at Pennsylvania State University-Hershey Medical…</summary>
+  </entry>
+  <entry>
+    <title>Naval Research Lab Completes First INSPYRE Field Campaign</title>
+    <link href="https://www.war.gov/News/News-Stories/Article/Article/4650233/naval-research-lab-completes-first-inspyre-field-campaign/"/>
+    <id>urn:ored-newsboard:rss-dod-news-a575cad9e9ea</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-17T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>War.gov / Defense.gov news (research-related)</name></author>
+    <summary>The U.S. Naval Research Laboratory completed its field campaign studying how wildfire smoke moves through the upper atmosphere. Researchers collected data to improve smoke forecasts and help the Navy assess effects on aviation, communications and optical systems.</summary>
+  </entry>
+  <entry>
+    <title>Notice of Change: Extension of NIH Parent K Notice of Funding Opportunities</title>
+    <link href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-008.html"/>
+    <id>urn:ored-newsboard:nih-not-od-27-008</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-16T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>NIH Guide for Grants and Contracts — policy notices &amp; RFIs</name></author>
+    <summary>Notice to extend all Parent K NOFOs.</summary>
+  </entry>
+  <entry>
+    <title>Research Facilities Act Program</title>
+    <link href="https://www.grants.gov/search-results-detail/364271"/>
+    <id>urn:ored-newsboard:grants-364271</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-16T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — USDA NIFA &amp; ARS opportunities</name></author>
+    <summary>The RFAP is listed in the Assistance Listings under number 10.246. RFAP is designed to provide financial assistance to qualifying institutions for the construction, alteration, acquisition, modernization, renovation, or remodeling of agricultural research facilities to conduct research in the fields of food and agricultural sciences (as defined in 7 U.S.C. 3103, see Appendix III for definition).</summary>
+  </entry>
+  <entry>
+    <title>Educational Hub for Expanding the Computational Genomics and Data Science Workforce (U24 Clinical Trials Not Allowed)</title>
+    <link href="https://www.grants.gov/search-results-detail/364269"/>
+    <id>urn:ored-newsboard:grants-364269</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-16T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — NIH forecasted &amp; posted opportunities</name></author>
+    <summary>The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) in 2027 to support the Computational Genomics and Data Science Educational Hub (Hub) (U24 activity code). The Hub leverages cloud platforms like NHGRI&#x27;s Genomic Data Science Analysis, Visualization, and Informatics Lab-space (AnVIL) and the All of Us Researcher Workbench to enable students and faculty at emerging research institutions (defined as institutions with less than $50M in Federal research expenditures per 42 USC 18901), to access large-scale genomic datasets without needing…</summary>
+  </entry>
+  <entry>
+    <title>Senate Science Funding Proposals Revealed</title>
+    <link href="https://www.aip.org/fyi/senate-science-funding-proposals-revealed"/>
+    <id>urn:ored-newsboard:rss-others-aip-fyi-9718c3b1319e</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-13T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>FYI: Science Policy News from AIP</name></author>
+    <summary>Senate appropriators propose modest budget increases for NSF and NASA science, in contrast to the House, ahead of the Dec. 11 funding deadline.</summary>
+  </entry>
+  <entry>
+    <title>National Policy for Nucleic Acid Synthesis Screening</title>
+    <link href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-007.html"/>
+    <id>urn:ored-newsboard:nih-not-od-27-007</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-13T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>NIH Guide for Grants and Contracts — policy notices &amp; RFIs</name></author>
+    <summary>The Federal Government is issuing a new National Policy for Nucleic Acid Synthesis Screening pursuant to Section 4 of Executive Order 14292.</summary>
+  </entry>
+  <entry>
+    <title>When Should Domestic Manufacturers Be Given Preference?</title>
+    <link href="https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/11/when-should-domestic-manufacturers-be-given-preference"/>
+    <id>urn:ored-newsboard:rss-others-nih-extramural-nexus-7b7f5b2acdbc</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-12T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>NIH Extramural Nexus</name></author>
+    <summary>NIH encourages grant recipients to give preference to domestic manufacturers when purchasing goods and services.</summary>
+  </entry>
+  <entry>
+    <title>Small Business Innovation Research / Small Business Technology Transfer Phase I, Phase II, Fast-Track Programs: Developing Deep Technologies that Advance U.S. Competitiveness and Security</title>
+    <link href="https://www.grants.gov/search-results-detail/364255"/>
+    <id>urn:ored-newsboard:grants-364255</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-12T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — NSF forecasted &amp; posted opportunities</name></author>
+    <summary>NSF invests in scientific discoveries, technological breakthroughs, and transformative innovations that strengthen economic growth, enhance security, and improve the lives of Americans and people around the world. In support of this mission, NSF is relaunching its SBIR/STTR programs (also known as America’s Seed Fund powered by NSF) following enactment of the Small Business Innovation and Economic Security Act to invest in startups and small businesses transforming high-risk technologies into products and services with commercial impacts. By investing federal R&amp;D funds in start-ups and small…</summary>
+  </entry>
+  <entry>
+    <title>Washington Update</title>
+    <link href="https://www.aplu.org/news-and-media/blog/2026/11/11/washington-update-194/"/>
+    <id>urn:ored-newsboard:rss-others-aplu-97e73b38c26a</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-11T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>APLU (Association of Public and Land-grant Universities)</name></author>
+    <summary>APLU Comments on Optional Practical Training (OPT) Fee Rule APLU filed a comment letter on Friday, November 6 in response to the U.S. Department of Homeland Security’s (DHS) proposal to impose substantial new fees on institutions whose international students participate in Optional Practical…</summary>
+  </entry>
+  <entry>
+    <title>Inside NSF’s ‘Depressing’ New Headquarters</title>
+    <link href="https://www.aip.org/fyi/inside-nsfs-depressing-new-headquarters"/>
+    <id>urn:ored-newsboard:rss-others-aip-fyi-cfda65062f60</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-11T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>FYI: Science Policy News from AIP</name></author>
+    <summary>NSF employees say their new headquarters is a major downgrade from their old building, with poor telecommunications connectivity and limited meeting spaces.</summary>
+  </entry>
+  <entry>
+    <title>Simplifying the Landscape of NIH Clinical Trial Funding Opportunities</title>
+    <link href="https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/11/simplifying-the-landscape-of-nih-clinical-trial-funding-opportunities"/>
+    <id>urn:ored-newsboard:rss-others-nih-extramural-nexus-d33b07615981</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-10T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>NIH Extramural Nexus</name></author>
+    <summary>As part of evolving efforts to simplify the landscape of Notices of Funding Opportunity (NOFOs), NIH is developing a suite of broad clinical trial NOFOs organized around different types of clinical trials rather than specific diseases or scientific topics.</summary>
+  </entry>
+  <entry>
+    <title>COGR Joins ACE in Multi Association Letter to DHS on Optical Practical Training Fees</title>
+    <link href="https://www.cogr.edu/blog/cogr-joins-ace-multi-association-letter-dhs-optical-practical-training-fees"/>
+    <id>urn:ored-newsboard:rss-others-cogr-c368752e9da9</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-09T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>COGR (Council on Governmental Relations)</name></author>
+    <summary>COGR Joins ACE in Multi Association Letter to DHS on Optical Practical Training Fees trusso Mon, 11/09/2026 - 15:23 Reducing Red Tape Mutli Coalition Letter to DHS on Optional Practical Training Fees.pdf View Display Date Nov 09, 2026 Hide Related Content Off Content Type Comment Letter</summary>
+  </entry>
+  <entry>
+    <title>Request for Information: Developing Menopause Common Data Elements</title>
+    <link href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-111.html"/>
+    <id>urn:ored-newsboard:nih-not-od-26-111</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-09T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>NIH Guide for Grants and Contracts — policy notices &amp; RFIs</name></author>
+    <summary>Purpose The National Institutes of Health (NIH) has issued a Request for Information (RFI) to gather input from the scientific community, health professionals, professional societies, patient advocates, data standards experts and the public to inform the development of Common Data Elements (CDEs) for menopause-related data collection across research, clinical care, and health-system settings. Menopause CDEs will standardize questions and defined response options to support the robust collection of data on issues related to women&#x27;s midlife health. Background Menopause is a normal, universal…</summary>
+  </entry>
+  <entry>
+    <title>Request for Information (RFI): Seeking New and Emerging Areas of Science Relevant to the NIDCD Mission, To Inform an Update of the NIDCD Strategic Plan for 2028-2032</title>
+    <link href="https://grants.nih.gov/grants/guide/notice-files/NOT-DC-26-008.html"/>
+    <id>urn:ored-newsboard:nih-not-dc-26-008</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-09T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>NIH Guide for Grants and Contracts — policy notices &amp; RFIs</name></author>
+    <summary>This Notice is a Request for Information on new and emerging areas of science relevant to the NIDCD Mission, to inform an update of the NIDCD Strategic Plan for 2028-2032. Please note that it is important to read the entire RFI to fully understand how your comments will be utilized and to help you prepare a constructive response.</summary>
+  </entry>
+  <entry>
+    <title>Science Policy Faces a Post-Election Shake-Up in Congress</title>
+    <link href="https://www.aip.org/fyi/science-policy-faces-a-post-election-shake-up-in-congress"/>
+    <id>urn:ored-newsboard:rss-others-aip-fyi-6ca28f589ff4</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-06T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>FYI: Science Policy News from AIP</name></author>
+    <summary>Decisions on spending and White House control over science grants await a lame-duck Congress.</summary>
+  </entry>
+  <entry>
+    <title>National Death Index Linkage Access for NIH-Supported Investigators</title>
+    <link href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-092.html"/>
+    <id>urn:ored-newsboard:nih-not-od-26-092</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-06T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>NIH Guide for Grants and Contracts — policy notices &amp; RFIs</name></author>
+    <summary>Since January 2020, through an agreement between the National Institutes of Health (NIH) and the Centers for Disease Control (CDC) National Center for Health Statistics, (NCHS), NIH will reimburse the NCHS National Death Index (NDI) for the costs of NIH-supported investigators to link their research databases with the NDI for the research aims supported by the NIH. &quot;NIH-supported investigators&quot; refers to extramural investigators actively funded by the NIH, contract investigators working under an active contract with the NIH, and intramural researchers employed by the NIH. These NIH-supported…</summary>
+  </entry>
+  <entry>
+    <title>Major Research Instrumentation Program: (MRI)</title>
+    <link href="https://www.grants.gov/search-results-detail/364243"/>
+    <id>urn:ored-newsboard:grants-364243</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-06T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — NSF forecasted &amp; posted opportunities</name></author>
+    <summary>The Major Research Instrumentation (MRI) Program ( MRI Website ) increases access to multi-user scientific and engineering instrumentation for research and training in the operation of the proposed equipment. An MRI award supports the acquisition of a multi-user research instrument through direct purchase from a vendor, or for the personnel and components required to develop an instrument with new capabilities that opens new opportunities to advance the frontiers in science and engineering research. MRI instruments are generally too costly and/or not appropriate for support through other NSF…</summary>
+  </entry>
+  <entry>
+    <title>Webinar Recording Now Available: Recent Updates Regarding Supporting a Safe and Respectful Workplace at Institutions Receiving NIH Funding</title>
+    <link href="https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/11/webinar-recording-now-available-recent-updates-regarding-supporting-a-safe-and-respectful-workplace-at-institutions-receiving-nih-funding"/>
+    <id>urn:ored-newsboard:rss-others-nih-extramural-nexus-1fadecda4080</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-05T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>NIH Extramural Nexus</name></author>
+    <summary>NIH recently discussed our long-standing policies, procedures, and expectations for recipient organizations to support a safe and respectful workplace. We also highlighted NIH’s new statutory authorities to strengthen accountability in hostile work environment investigations, and help prevent…</summary>
+  </entry>
+  <entry>
+    <title>Draft Policy Update to the NIH Policy for Data and Safety Monitoring</title>
+    <link href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-006.html"/>
+    <id>urn:ored-newsboard:nih-not-od-27-006</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-11-02T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>NIH Guide for Grants and Contracts — policy notices &amp; RFIs</name></author>
+    <summary>The National Institutes of Health (NIH) is committed to ensuring risk-based monitoring for participant safety and to upholding the quality and integrity of data for all NIH-supported clinical research.To further this goal, NIH is seeking public input on proposed updates to the 1998 NIH Policy for Data and Safety Monitoring and on what supplemental resources would benefit the research community.</summary>
+  </entry>
+  <entry>
+    <title>Driving Innovation through Challenges and Prize Competitions</title>
+    <link href="https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/10/driving-innovation-through-challenges-and-prize-competitions"/>
+    <id>urn:ored-newsboard:rss-others-nih-extramural-nexus-a422dac8f71b</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-10-30T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>NIH Extramural Nexus</name></author>
+    <summary>NIH continues to expand its use of challenges and prize competitions as part of its strategy to foster innovation and solve complex biomedical and public health problems. Through this approach, NIH engages a wider range of innovators, encourages creative approaches, rewards novel ideas and proven…</summary>
+  </entry>
+  <entry>
+    <title>NSF Guidance on Financial Assistance (GFA)</title>
+    <link href="https://www.cogr.edu/blog/nsf-guidance-financial-assistance-gfa"/>
+    <id>urn:ored-newsboard:rss-others-cogr-7e2de437b35d</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-10-30T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>COGR (Council on Governmental Relations)</name></author>
+    <summary>NSF Guidance on Financial Assistance (GFA) trusso Fri, 10/30/2026 - 11:39 Proposals &amp; Awards Proposals &amp; Award Policies Click to download. NSF Guidance on Financial Assistance (1).docx Download Display Date Oct 28, 2026 Hide Related Content Off Content Type External Resource</summary>
+  </entry>
+  <entry>
+    <title>Energy Department Announces Over $230 Million Funding Opportunity to Strengthen America&#x27;s Grid Supply Chain and Lower Electricity Costs</title>
+    <link href="https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid"/>
+    <id>urn:ored-newsboard:rss-doe-news-51ad00b0bcc9</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-10-30T00:00:00Z</published>
+    <category term="agency-notices" label="Agency Policy Statements and Notices"/>
+    <author><name>Energy.gov news (science &amp; research funding)</name></author>
+    <summary>Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America&#x27;s electric grid.</summary>
+  </entry>
+  <entry>
+    <title>Grid Supply Chain Alternatives to Lead Energy Dominance (SCALED)</title>
+    <link href="https://www.grants.gov/search-results-detail/364174"/>
+    <id>urn:ored-newsboard:grants-364174</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-10-30T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — DOE forecasted &amp; posted opportunities</name></author>
+    <summary>Grid Supply Chain Alternatives to Lead Energy Dominance (SCALED) This initiative will deploy a multi-faceted approach to bolster domestic capabilities to withstand supply chain shocks, ensure a reliable energy infrastructure, and position the U.S. as a global leader in foundational grid technologies. Modification 000001: Issued to update NOFO, Part 1 Section II.A. Eligibility - Participant Limitations to clarify that Tennessee Valley Authority (TVA) and Department of Energy Power Marketing Administrations (PMAs) as eligible (prime) applicants for Topic Area 2, only.</summary>
+  </entry>
+  <entry>
+    <title>COGR Joins Multi-Coalition Letter to IRS on Proposed Rule on Racial Nondiscrimination in Private Schools</title>
+    <link href="https://www.cogr.edu/blog/cogr-joins-multi-coalition-letter-irs-proposed-rule-racial-nondiscrimination-private-schools"/>
+    <id>urn:ored-newsboard:rss-others-cogr-6ff7fcff52fe</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-10-29T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>COGR (Council on Governmental Relations)</name></author>
+    <summary>COGR Joins Multi-Coalition Letter to IRS on Proposed Rule on Racial Nondiscrimination in Private Schools trusso Thu, 10/29/2026 - 14:55 Financial Management &amp; Compliance Other Post Award Comments-IRS-Tax-Exempt-Status.pdf View Display Date Oct 29, 2026 Hide Related Content Off Content Type Comment…</summary>
+  </entry>
+  <entry>
+    <title>Research Security in Practice: Tools, Insights &amp; Institutional Perspectives</title>
+    <link href="https://www.cogr.edu/blog/research-security-practice-tools-insights-institutional-perspectives"/>
+    <id>urn:ored-newsboard:rss-others-cogr-1303fb190e5e</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-10-29T00:00:00Z</published>
+    <category term="others" label="What Others Are Saying"/>
+    <author><name>COGR (Council on Governmental Relations)</name></author>
+    <summary>Research Security in Practice: Tools, Insights &amp; Institutional Perspectives trusso Thu, 10/29/2026 - 12:48 Science &amp; Security Other Science &amp; Security ARGUS Demonstration.pdf View Display Date Oct 22, 2026 Collection October 22-23, 2026 COGR Meeting Hide Related Content Off Content Type Event…</summary>
+  </entry>
+  <entry>
+    <title>AFRL/AFOSR Fiscal Year (FY) 2027 University Center for High-Speed Aerothermoelasticity</title>
+    <link href="https://www.grants.gov/search-results-detail/364172"/>
+    <id>urn:ored-newsboard:grants-364172</id>
+    <updated>2026-11-20T19:55:04Z</updated>
+    <published>2026-10-29T00:00:00Z</published>
+    <category term="priorities" label="Agency Funding Priorities"/>
+    <author><name>Grants.gov — DOD research offices (AFOSR, AFRL, ONR, ARO/Army, DARPA, DTRA)</name></author>
+    <summary>The Air Force Office of Scientific Research, in partnership with the Air Force Research Lab (AFRL) Air Warfare Directorate (RA), intends to provide support for a multidisciplinary team of scientists and engineers at U.S. universities to establish a university-led Center for High-Speed Aerothermoelasticity. This multidisciplinary, basic research initiative focuses on investigating complex problem sets involving the fundamental physics at the intersection of high-speed fluid mechanics, thermal transport, and structural sciences. By supporting a balanced, integrated approach across computational…</summary>
+  </entry>
+</feed>

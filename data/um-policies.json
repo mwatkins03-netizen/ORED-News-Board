@@ -1,0 +1,974 @@
+{
+  "retrievedAt": "2026-11-20T19:53:29Z",
+  "note": "Curated index of public University of Mississippi pages relevant to sponsored research, assembled from olemiss.edu/ored (research.olemiss.edu redirects there) and the UM Policy Directory (policies.olemiss.edu). Every URL was fetched and returned HTTP 200 on the retrieval date; titles come from the pages and descriptions only paraphrase what each page says. Policy entries use the directory's 'Policy Name' with its code. Not legal advice; check the live page for current text.",
+  "policies": [
+    {
+      "id": "ored-home",
+      "title": "Office for Research and Economic Development",
+      "url": "https://olemiss.edu/ored/",
+      "office": "Office for Research and Economic Development",
+      "description": "ORED's home page. It explains that ORED supports researchers, encourages collaboration and helps turn innovation into progress, and gives the office's contact details.",
+      "keywords": [
+        "ored",
+        "research office",
+        "vice chancellor for research",
+        "research support",
+        "contact",
+        "research administration",
+        "university of mississippi research",
+        "economic development"
+      ],
+      "topics": [
+        "other"
+      ]
+    },
+    {
+      "id": "researchers-toolkit",
+      "title": "Researcher's Toolkit",
+      "url": "https://olemiss.edu/research/resources-for-researchers/",
+      "office": "Office for Research and Economic Development",
+      "description": "A quick-access toolkit for planning, developing and managing a research project at UM. It links to forms, early-stage planning resources and project-management tools.",
+      "keywords": [
+        "toolkit",
+        "getting started",
+        "new researcher",
+        "proposal development",
+        "forms",
+        "resources",
+        "project management",
+        "planning",
+        "sole source",
+        "award terms"
+      ],
+      "topics": [
+        "proposal-routing",
+        "other"
+      ]
+    },
+    {
+      "id": "ored-forms",
+      "title": "Research-Related Forms",
+      "url": "https://olemiss.edu/ored/forms/",
+      "office": "Office for Research and Economic Development",
+      "description": "A list of commonly used research forms. It includes the SPAN form, transmittal form, budget templates (with and without cost share), the request for cost share form, the F&A rate agreement and fringe benefit rates.",
+      "keywords": [
+        "forms",
+        "span form",
+        "transmittal",
+        "budget template",
+        "budget justification",
+        "cost share form",
+        "f&a rate agreement",
+        "fringe benefit rates",
+        "institutional support",
+        "limited submission"
+      ],
+      "topics": [
+        "proposal-routing",
+        "indirect-costs",
+        "cost-sharing"
+      ]
+    },
+    {
+      "id": "f-and-a-rate-agreement",
+      "title": "F&A Rate Agreement (UM NICRA 030425.pdf)",
+      "url": "https://olemiss.app.box.com/s/6kd7uoxuusbmcstl7xfi1e6jipjpewf2",
+      "office": "Office for Research and Economic Development - Sponsored Programs Administration",
+      "description": "The negotiated indirect cost rate agreement file (UM NICRA 030425.pdf), which the ORED forms page lists as the 'F&A Rate Agreement'. It is hosted on UM's Box.",
+      "keywords": [
+        "f&a",
+        "f and a",
+        "indirect cost rate",
+        "nicra",
+        "negotiated rate",
+        "overhead",
+        "facilities and administrative",
+        "rate agreement",
+        "idc",
+        "budget"
+      ],
+      "topics": [
+        "indirect-costs"
+      ]
+    },
+    {
+      "id": "spa",
+      "title": "Sponsored Programs Administration",
+      "url": "https://olemiss.edu/ored/sponsored-programs-administration/",
+      "office": "Office for Research and Economic Development - Sponsored Programs Administration",
+      "description": "ORED's Sponsored Programs Administration (SPA) supports investigators through every stage of externally funded grants, contracts and agreements, from finding funding to managing awards.",
+      "keywords": [
+        "spa",
+        "sponsored programs",
+        "grants office",
+        "contracts",
+        "external funding",
+        "research administrator",
+        "award management",
+        "proposal",
+        "agreements"
+      ],
+      "topics": [
+        "proposal-routing",
+        "other"
+      ]
+    },
+    {
+      "id": "pre-award",
+      "title": "Pre-Award Services",
+      "url": "https://olemiss.edu/ored/sponsored-programs-administration/pre-award-services/",
+      "office": "Office for Research and Economic Development - Sponsored Programs Administration",
+      "description": "A step-by-step guide for PIs from finding a funding opportunity to submitting a proposal. It covers the SPAN form, internal routing, a recommended budget timeline (starting 3-6 months out), fringe, effort, allowable costs, cost sharing, required federal certifications and COI disclosure.",
+      "keywords": [
+        "pre-award",
+        "proposal submission",
+        "span form",
+        "internal routing",
+        "budget preparation",
+        "timeline",
+        "deadline",
+        "fringe benefits",
+        "institutional base salary",
+        "allowable costs",
+        "certifications",
+        "lobbying",
+        "debarment"
+      ],
+      "topics": [
+        "proposal-routing",
+        "cost-sharing",
+        "effort-reporting",
+        "indirect-costs"
+      ]
+    },
+    {
+      "id": "post-award",
+      "title": "Post-Award Management",
+      "url": "https://olemiss.edu/ored/sponsored-programs-administration/post-award-management/",
+      "office": "Office for Research and Economic Development - Sponsored Programs Administration",
+      "description": "Guidance on managing an award from acceptance to closeout. It covers the PI's duties for budget oversight, effort reporting to the Accounting Office, progress and financial reports, compliance, subrecipient monitoring and closeout.",
+      "keywords": [
+        "post-award",
+        "award management",
+        "award acceptance",
+        "closeout",
+        "progress report",
+        "financial report",
+        "budget modification",
+        "effort reporting",
+        "subrecipient monitoring",
+        "unallowable costs"
+      ],
+      "topics": [
+        "effort-reporting",
+        "subawards",
+        "other"
+      ]
+    },
+    {
+      "id": "subawards",
+      "title": "Subawards",
+      "url": "https://olemiss.edu/ored/sponsored-programs-administration/subawards/",
+      "office": "Office for Research and Economic Development - Sponsored Programs Administration",
+      "description": "Explains how UM issues and manages subawards to other organizations. It includes the subrecipient-vs-contractor checklist, the Subrecipient Commitment Form and the request to issue or modify a subcontract.",
+      "keywords": [
+        "subaward",
+        "subcontract",
+        "subrecipient",
+        "contractor determination",
+        "subrecipient commitment form",
+        "collaborator",
+        "pass-through",
+        "outgoing subaward",
+        "monitoring"
+      ],
+      "topics": [
+        "subawards"
+      ]
+    },
+    {
+      "id": "risc",
+      "title": "Research Integrity, Security, and Compliance",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance",
+      "description": "The landing page for UM's research compliance team. It offers guidance on ethical, security and regulatory requirements and links to common compliance topics.",
+      "keywords": [
+        "compliance",
+        "research integrity",
+        "risc",
+        "regulations",
+        "irb",
+        "iacuc",
+        "research security",
+        "export control",
+        "conflict of interest",
+        "research safety"
+      ],
+      "topics": [
+        "human-subjects",
+        "animal-subjects",
+        "research-security",
+        "conflict-of-interest",
+        "misconduct"
+      ]
+    },
+    {
+      "id": "human-subjects",
+      "title": "Human Subjects Research",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/human-subjects-research/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance",
+      "description": "Tools and resources for getting through UM's Institutional Review Board (IRB) process: submitting, reviewing and managing human subjects protocols so studies meet federal, state and institutional rules.",
+      "keywords": [
+        "irb",
+        "human subjects",
+        "protocol",
+        "institutional review board",
+        "exempt",
+        "consent",
+        "common rule",
+        "human research",
+        "submission",
+        "citi"
+      ],
+      "topics": [
+        "human-subjects"
+      ]
+    },
+    {
+      "id": "animal-research",
+      "title": "Animal Research",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/animal-research/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance",
+      "description": "Guidance and resources for ethical and compliant animal research at UM, including IACUC protocol forms, the IACUC policy index, guidelines and how to report concerns.",
+      "keywords": [
+        "iacuc",
+        "animal research",
+        "animal protocol",
+        "vertebrate animals",
+        "animal welfare",
+        "olaw",
+        "phs policy",
+        "animal care",
+        "protocol forms"
+      ],
+      "topics": [
+        "animal-subjects"
+      ]
+    },
+    {
+      "id": "coi-page",
+      "title": "Conflict of Interest",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/conflict-of-interest/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance",
+      "description": "Explains that investigators on any sponsored project must disclose financial interests that may create a real or perceived conflict, which UM then manages or eliminates. It defines significant financial interests and says disclosure will not delay proposals.",
+      "keywords": [
+        "conflict of interest",
+        "coi",
+        "significant financial interest",
+        "sfi",
+        "disclosure",
+        "objectivity in research",
+        "financial interest",
+        "outside interests",
+        "fcoi"
+      ],
+      "topics": [
+        "conflict-of-interest"
+      ]
+    },
+    {
+      "id": "misconduct-page",
+      "title": "Research Misconduct",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/research-misconduct/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance",
+      "description": "Describes research misconduct (fabrication, falsification and plagiarism), why it matters, and links to UM's Research Misconduct Policy.",
+      "keywords": [
+        "research misconduct",
+        "fabrication",
+        "falsification",
+        "plagiarism",
+        "ffp",
+        "allegation",
+        "research integrity",
+        "ori",
+        "inquiry",
+        "investigation"
+      ],
+      "topics": [
+        "misconduct"
+      ]
+    },
+    {
+      "id": "rcr-guidelines",
+      "title": "Responsible Conduct of Research Guidelines",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/responsible-conduct-of-research-guidelines/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance",
+      "description": "UM's guidelines for the responsible conduct of research (RCR), a framework for ethical and professional research practice tied to federal requirements. It lists RCR training modules, including data management, conflicts of interest and research misconduct.",
+      "keywords": [
+        "rcr",
+        "responsible conduct of research",
+        "research ethics",
+        "training",
+        "citi",
+        "data management",
+        "mentoring",
+        "peer review",
+        "nsf rcr",
+        "nih rcr"
+      ],
+      "topics": [
+        "misconduct",
+        "data-management",
+        "conflict-of-interest"
+      ]
+    },
+    {
+      "id": "report-concerns",
+      "title": "How to Report Concerns",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/how-to-report-concerns/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance",
+      "description": "How and when to report suspected research misconduct or concerns about human or animal research protocols at UM.",
+      "keywords": [
+        "report concern",
+        "whistleblower",
+        "ethics line",
+        "misconduct report",
+        "animal welfare concern",
+        "irb concern",
+        "noncompliance",
+        "allegation"
+      ],
+      "topics": [
+        "misconduct",
+        "human-subjects",
+        "animal-subjects"
+      ]
+    },
+    {
+      "id": "research-security",
+      "title": "Research Security",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/research-security/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance (Research Security)",
+      "description": "Explains UM's research security program for protecting federally funded research. It covers NSPM-33, CHIPS & Science Act requirements such as the malign foreign talent recruitment prohibition, NIST 800-171/CUI, and new DOE, NIH and NSF disclosure requirements.",
+      "keywords": [
+        "research security",
+        "nspm-33",
+        "chips and science act",
+        "foreign influence",
+        "malign foreign talent",
+        "cui",
+        "nist 800-171",
+        "disclosure",
+        "1286 list",
+        "undue foreign influence"
+      ],
+      "topics": [
+        "research-security",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "research-security-training",
+      "title": "Training & Awareness",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/research-security/training-and-awareness/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance (Research Security)",
+      "description": "Announces UM's mandatory Research Security Training for everyone involved in sponsored research, in line with NSF Important Notice No. 149, NIH NOT-OD-25-133 and DOE FAL 2025-022. Named project personnel must finish it before proposals are submitted, by agency-specific deadlines.",
+      "keywords": [
+        "research security training",
+        "mandatory training",
+        "nsf important notice 149",
+        "not-od-25-133",
+        "doe fal 2025-022",
+        "proposal requirement",
+        "certification",
+        "usda",
+        "training deadline"
+      ],
+      "topics": [
+        "research-security"
+      ]
+    },
+    {
+      "id": "export-control-page",
+      "title": "Export Control",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/research-security/export-control/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance (Research Security)",
+      "description": "Defines an export, including physical shipment, hand-carrying, email, presentations or access by a non-U.S. person. It explains the federal export control regulations UM researchers must follow and how Research Security can help.",
+      "keywords": [
+        "export control",
+        "ear",
+        "itar",
+        "deemed export",
+        "foreign national",
+        "ofac",
+        "sanctions",
+        "shipping",
+        "controlled technology",
+        "non-u.s. person"
+      ],
+      "topics": [
+        "export-controls",
+        "research-security"
+      ]
+    },
+    {
+      "id": "cyber-security",
+      "title": "Cyber Security",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/research-security/cyber-security/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance (Research Security)",
+      "description": "States that UM IT security policies apply to all research activity and devices. Projects that need specific data protection, such as Controlled Unclassified Information (CUI), must arrange it with the Director of Research Security.",
+      "keywords": [
+        "cybersecurity",
+        "cui",
+        "controlled unclassified information",
+        "it security",
+        "data protection",
+        "nist 800-171",
+        "research data security",
+        "secure computing"
+      ],
+      "topics": [
+        "cybersecurity",
+        "research-security",
+        "data-management"
+      ]
+    },
+    {
+      "id": "international-collaboration",
+      "title": "International Collaboration",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/research-security/international-collaboration/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance (Research Security)",
+      "description": "Advice on research security due diligence before sharing research materials, data or equipment with international collaborators, including knowing who you are working with and why.",
+      "keywords": [
+        "international collaboration",
+        "foreign collaborator",
+        "due diligence",
+        "sharing materials",
+        "foreign partner",
+        "research security",
+        "export",
+        "visiting scholar"
+      ],
+      "topics": [
+        "research-security",
+        "export-controls"
+      ]
+    },
+    {
+      "id": "international-travel",
+      "title": "International Travel",
+      "url": "https://olemiss.edu/ored/integrity-security-compliance/research-security/international-travel/",
+      "office": "Office for Research and Economic Development - Research Integrity, Security, and Compliance (Research Security)",
+      "description": "Research security information for UM faculty, staff and students travelling abroad. It notes that UM-funded travel, including sponsored projects, needs prior authorization and that the Research Security Office reviews international travel forms.",
+      "keywords": [
+        "international travel",
+        "foreign travel",
+        "travel authorization",
+        "laptop",
+        "export",
+        "research security review",
+        "travel approval",
+        "sponsored travel"
+      ],
+      "topics": [
+        "research-security",
+        "export-controls"
+      ]
+    },
+    {
+      "id": "libraries-ssds",
+      "title": "Scholar Support and Data Services",
+      "url": "https://libraries.olemiss.edu/services/scholar-support-and-data-services/",
+      "office": "University Libraries",
+      "description": "The UM Libraries' Scholar Support and Data Services unit. It offers free workshops (including on data management plans) and scholarly communication help with rights retention, journal selection, open access and research impact.",
+      "keywords": [
+        "data management plan",
+        "dmp",
+        "open access",
+        "public access",
+        "rights retention",
+        "scholarly communication",
+        "library",
+        "research impact",
+        "workshops",
+        "predatory publishers"
+      ],
+      "topics": [
+        "data-management",
+        "public-access"
+      ]
+    },
+    {
+      "id": "policy-rsp-ra-200-001",
+      "title": "Definition of a Principal Investigator (RSP.RA.200.001)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10874763",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "Who may serve as principal investigator on an externally sponsored project at UM.",
+      "keywords": [
+        "principal investigator",
+        "pi eligibility",
+        "who can be pi",
+        "co-pi",
+        "sponsored project",
+        "grant",
+        "contract",
+        "proposal"
+      ],
+      "topics": [
+        "proposal-routing"
+      ]
+    },
+    {
+      "id": "policy-rsp-ra-200-002",
+      "title": "ORSP Administrative Routing Policy (RSP.RA.200.002)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10874764",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "All requests to external sponsors for research or scholarly/creative funding must be processed through UM's sponsored programs office; the policy links the transmittal page and SPAN form.",
+      "keywords": [
+        "routing",
+        "internal routing",
+        "transmittal",
+        "span form",
+        "proposal approval",
+        "submission",
+        "sponsored program",
+        "internal deadline"
+      ],
+      "topics": [
+        "proposal-routing"
+      ]
+    },
+    {
+      "id": "policy-rsp-ra-200-003",
+      "title": "Full Recovery of F&A Costs Required (RSP.RA.200.003)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10874765",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "All requests to external sponsors must include full recovery of Facilities and Administrative (F&A) costs unless the sponsor explicitly limits or prohibits them.",
+      "keywords": [
+        "f&a",
+        "indirect costs",
+        "overhead",
+        "full recovery",
+        "facilities and administrative",
+        "rate cap",
+        "idc waiver",
+        "sponsor limit",
+        "15 percent"
+      ],
+      "topics": [
+        "indirect-costs"
+      ]
+    },
+    {
+      "id": "policy-rsp-ra-200-004",
+      "title": "Cost Sharing on Sponsored Projects (RSP.RA.200.004)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10874768",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "When cost sharing is allowed in sponsored-project budgets, and how to document it in the proposal and throughout the project.",
+      "keywords": [
+        "cost sharing",
+        "matching",
+        "voluntary cost share",
+        "mandatory cost share",
+        "committed effort",
+        "budget",
+        "documentation",
+        "in-kind"
+      ],
+      "topics": [
+        "cost-sharing"
+      ]
+    },
+    {
+      "id": "policy-rsp-ri-301-001",
+      "title": "Institutional Review Board Authority (RSP.RI.301.001)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10879815",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "Defines and explains the authority of UM's Institutional Review Board (IRB).",
+      "keywords": [
+        "irb",
+        "institutional review board",
+        "authority",
+        "human subjects",
+        "approval",
+        "common rule",
+        "oversight",
+        "irb policy"
+      ],
+      "topics": [
+        "human-subjects"
+      ]
+    },
+    {
+      "id": "policy-rsp-ri-301-015",
+      "title": "Exempt Human Research (RSP.RI.301.015)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=11082360",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "Criteria for classifying research as exempt, and how the IRB reviews exempt research.",
+      "keywords": [
+        "exempt",
+        "exempt research",
+        "irb",
+        "exemption categories",
+        "human subjects",
+        "review",
+        "minimal risk",
+        "common rule"
+      ],
+      "topics": [
+        "human-subjects"
+      ]
+    },
+    {
+      "id": "policy-rsp-ri-301-016",
+      "title": "Electronic Human Subject Data Security (RSP.RI.301.016)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=11082361",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "Data security requirements for identifiable and sensitive electronic human subject data.",
+      "keywords": [
+        "data security",
+        "identifiable data",
+        "sensitive data",
+        "encryption",
+        "human subject data",
+        "irb",
+        "confidentiality",
+        "storage",
+        "pii"
+      ],
+      "topics": [
+        "human-subjects",
+        "data-management",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "policy-rsp-ri-302-001",
+      "title": "Institutional Animal Care Authority (RSP.RI.302.001)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10879817",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "Sets out the authority of UM's Institutional Animal Care and Use Committee (IACUC).",
+      "keywords": [
+        "iacuc",
+        "animal care",
+        "authority",
+        "animal research",
+        "protocol approval",
+        "oversight",
+        "phs policy",
+        "animal welfare"
+      ],
+      "topics": [
+        "animal-subjects"
+      ]
+    },
+    {
+      "id": "policy-rsp-ri-302-027",
+      "title": "IACUC Animal Use Policy (RSP.RI.302.027)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=13516780",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "Sets out authority and expectations for animal use at UM.",
+      "keywords": [
+        "iacuc",
+        "animal use",
+        "animal research",
+        "expectations",
+        "vertebrate",
+        "protocol",
+        "animal welfare",
+        "animal use policy"
+      ],
+      "topics": [
+        "animal-subjects"
+      ]
+    },
+    {
+      "id": "policy-rsp-ri-303-001",
+      "title": "Objectivity in Research (RSP.RI.303.001)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10874766",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "UM's policy and procedures on conflicts of interest in research and educational sponsored projects, meant to protect the credibility of UM's sponsored work and public trust in it.",
+      "keywords": [
+        "conflict of interest",
+        "coi",
+        "fcoi",
+        "objectivity",
+        "financial disclosure",
+        "significant financial interest",
+        "phs fcoi",
+        "management plan"
+      ],
+      "topics": [
+        "conflict-of-interest"
+      ]
+    },
+    {
+      "id": "policy-rsp-ri-303-002",
+      "title": "Research Misconduct (RSP.RI.303.002)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10874767",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "UM's research misconduct policy.",
+      "keywords": [
+        "research misconduct",
+        "fabrication",
+        "falsification",
+        "plagiarism",
+        "allegation",
+        "inquiry",
+        "investigation",
+        "ori",
+        "42 cfr 93"
+      ],
+      "topics": [
+        "misconduct"
+      ]
+    },
+    {
+      "id": "policy-rsp-ri-303-003",
+      "title": "Responsible Conduct of Research (RSP.RI.303.003)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=11266284",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "Requires sponsored-project personnel to complete education in the responsible conduct of research and in university, state and federal regulations.",
+      "keywords": [
+        "rcr",
+        "responsible conduct of research",
+        "training requirement",
+        "research ethics",
+        "citi",
+        "sponsored project personnel",
+        "nsf",
+        "nih"
+      ],
+      "topics": [
+        "misconduct",
+        "conflict-of-interest"
+      ]
+    },
+    {
+      "id": "policy-rsp-ri-304-001",
+      "title": "IBC Authority (RSP.RI.304.001)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=13325876",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "Sets out the authority and charge of UM's Institutional Biosafety Committee (IBC).",
+      "keywords": [
+        "ibc",
+        "biosafety",
+        "institutional biosafety committee",
+        "recombinant dna",
+        "nih guidelines",
+        "biohazard",
+        "registration",
+        "infectious agents"
+      ],
+      "topics": [
+        "other"
+      ]
+    },
+    {
+      "id": "policy-rsp-ri-500-001",
+      "title": "Export Control (RSP.RI.500.001)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=13275676",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "States UM's commitment to complying with U.S. export control laws and lists the internal and international activities that need prior institutional export control review.",
+      "keywords": [
+        "export control",
+        "ear",
+        "itar",
+        "ofac",
+        "deemed export",
+        "international shipment",
+        "export review",
+        "foreign national",
+        "controlled items"
+      ],
+      "topics": [
+        "export-controls",
+        "research-security"
+      ]
+    },
+    {
+      "id": "policy-rsp-ri-500-002",
+      "title": "MFTRP Participation Prohibition (RSP.RI.500.002)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=13278185",
+      "office": "Office for Research & Econ Development (UM Policy Directory)",
+      "description": "Strictly prohibits UM employees involved in federally sponsored research from taking part in a Malign Foreign Talent Recruitment Program (MFTRP).",
+      "keywords": [
+        "malign foreign talent recruitment",
+        "mftrp",
+        "talent program",
+        "chips act",
+        "research security",
+        "foreign influence",
+        "certification",
+        "federal funding"
+      ],
+      "topics": [
+        "research-security"
+      ]
+    },
+    {
+      "id": "policy-adm-ac-100-100",
+      "title": "Effort Certification (ADM.AC.100.100)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10644084",
+      "office": "Accounting (UM Policy Directory)",
+      "description": "Effort charged directly to, or cost-shared on, federally sponsored projects must be certified through UM's electronic effort reporting system.",
+      "keywords": [
+        "effort reporting",
+        "effort certification",
+        "time and effort",
+        "payroll",
+        "cost share effort",
+        "federal award",
+        "2 cfr 200.430",
+        "certify effort"
+      ],
+      "topics": [
+        "effort-reporting",
+        "cost-sharing"
+      ]
+    },
+    {
+      "id": "policy-adm-ac-100-300",
+      "title": "Allowable/Allocable Costs Sponsored Proj (ADM.AC.100.300)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10644087",
+      "office": "Accounting (UM Policy Directory)",
+      "description": "PIs and departments are ultimately responsible for defending every cost charged to their sponsored projects, and must reimburse the project for any charge later found unallowable.",
+      "keywords": [
+        "allowable costs",
+        "allocable",
+        "unallowable",
+        "uniform guidance",
+        "2 cfr 200",
+        "cost principles",
+        "audit",
+        "direct costs"
+      ],
+      "topics": [
+        "other",
+        "indirect-costs"
+      ]
+    },
+    {
+      "id": "policy-adm-ac-100-500",
+      "title": "Facilities & Administrative Rate (ADM.AC.100.500)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10644089",
+      "office": "Accounting (UM Policy Directory)",
+      "description": "UM charges Facilities and Administrative (F&A) costs to all sponsored projects at the full rate.",
+      "keywords": [
+        "f&a rate",
+        "indirect cost rate",
+        "facilities and administrative",
+        "overhead",
+        "negotiated rate",
+        "full rate",
+        "idc",
+        "indirect costs"
+      ],
+      "topics": [
+        "indirect-costs"
+      ]
+    },
+    {
+      "id": "policy-adm-ac-100-910",
+      "title": "Program Income (ADM.AC.100.910)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10644280",
+      "office": "Accounting (UM Policy Directory)",
+      "description": "PIs must identify and document program income on projects from both federal and non-federal sponsors.",
+      "keywords": [
+        "program income",
+        "income",
+        "fees",
+        "sponsored project revenue",
+        "federal award",
+        "reporting",
+        "documentation",
+        "non-federal sponsor"
+      ],
+      "topics": [
+        "other"
+      ]
+    },
+    {
+      "id": "policy-aca-gs-700-002",
+      "title": "Graduate Student Use of Generative AI (ACA.GS.700.002)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=13589622",
+      "office": "Provost/VC for Academic Affairs (UM Policy Directory)",
+      "description": "Sets out appropriate use of generative AI tools in graduate education. Students stay fully responsible for the accuracy of submitted work, even when errors come from an AI tool.",
+      "keywords": [
+        "generative ai",
+        "ai",
+        "artificial intelligence",
+        "chatgpt",
+        "graduate students",
+        "thesis",
+        "dissertation",
+        "ai policy",
+        "accuracy"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "policy-aca-fg-300-005",
+      "title": "Faculty Consulting Policy (ACA.FG.300.005)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10647006",
+      "office": "Provost/VC for Academic Affairs (UM Policy Directory)",
+      "description": "Eligibility, limits and procedures for faculty doing outside consulting.",
+      "keywords": [
+        "consulting",
+        "outside activities",
+        "faculty consulting",
+        "external activities",
+        "outside employment",
+        "approval",
+        "conflict of commitment",
+        "faculty"
+      ],
+      "topics": [
+        "conflict-of-interest"
+      ]
+    },
+    {
+      "id": "policy-hro-em-300-300",
+      "title": "Employee Conflict of Interest (HRO.EM.300.300)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=10656208",
+      "office": "Human Resources (UM Policy Directory)",
+      "description": "Guidelines for spotting employee conflicts of interest under state ethics law, where to get more information, and the consequences of violations.",
+      "keywords": [
+        "conflict of interest",
+        "state ethics law",
+        "employee",
+        "ethics",
+        "state ethics",
+        "contracts",
+        "coi",
+        "legal"
+      ],
+      "topics": [
+        "conflict-of-interest"
+      ]
+    },
+    {
+      "id": "policy-adm-hc-200-010",
+      "title": "Policy on HIPAA Compliant Research HIPAA (ADM.HC.200.010)",
+      "url": "https://policies.olemiss.edu/ShowDetails.jsp?istatPara=1&policyObjidPara=12309143",
+      "office": "Information Technology (UM Policy Directory)",
+      "description": "Rules for using protected health information from HIPAA-covered entities in research.",
+      "keywords": [
+        "hipaa",
+        "phi",
+        "protected health information",
+        "covered entity",
+        "health data",
+        "privacy rule",
+        "authorization",
+        "de-identified"
+      ],
+      "topics": [
+        "human-subjects",
+        "data-management"
+      ]
+    }
+  ]
+}

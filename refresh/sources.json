@@ -1,0 +1,958 @@
+[
+  {
+    "id": "grants-nih",
+    "name": "Grants.gov — NIH forecasted & posted opportunities",
+    "section": "priorities",
+    "agency": "NIH",
+    "homepage": "https://www.grants.gov/search-grants?agencyCode=HHS-NIH11",
+    "type": "grants_gov",
+    "url": "https://api.grants.gov/v1/api/search2",
+    "params": {
+      "agencies": "HHS-NIH11",
+      "oppStatuses": "forecasted|posted",
+      "rows": 40,
+      "fetchDetails": true,
+      "windowDays": 60
+    },
+    "maxItems": 6,
+    "cors": true,
+    "terms": "U.S. government work; public domain. Grants.gov API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "grants-nsf",
+    "name": "Grants.gov — NSF forecasted & posted opportunities",
+    "section": "priorities",
+    "agency": "NSF",
+    "homepage": "https://www.grants.gov/search-grants?agencyCode=NSF",
+    "type": "grants_gov",
+    "url": "https://api.grants.gov/v1/api/search2",
+    "params": {
+      "agencies": "NSF",
+      "oppStatuses": "forecasted|posted",
+      "rows": 40,
+      "fetchDetails": true
+    },
+    "maxItems": 5,
+    "cors": true,
+    "terms": "U.S. government work; public domain. Grants.gov API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "grants-doe",
+    "name": "Grants.gov — DOE forecasted & posted opportunities",
+    "section": "priorities",
+    "agency": "DOE",
+    "homepage": "https://www.grants.gov/search-grants?agencyCode=DOE",
+    "type": "grants_gov",
+    "url": "https://api.grants.gov/v1/api/search2",
+    "params": {
+      "agencies": "DOE|DOE-SC|DOE-ARPAE|DOE-GFO|DOE-01|DOE-ID|DOE-NETL|DOE-NNSA|DOE-OE",
+      "oppStatuses": "forecasted|posted",
+      "rows": 40,
+      "fetchDetails": true,
+      "windowDays": 240
+    },
+    "maxItems": 5,
+    "cors": true,
+    "terms": "U.S. government work; public domain. Grants.gov API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "grants-dod",
+    "name": "Grants.gov — DOD research offices (AFOSR, AFRL, ONR, ARO/Army, DARPA, DTRA)",
+    "section": "priorities",
+    "agency": "DOD",
+    "homepage": "https://www.grants.gov/search-grants?agencyCode=DOD",
+    "type": "grants_gov",
+    "url": "https://api.grants.gov/v1/api/search2",
+    "params": {
+      "agencies": "DOD|DOD-AFOSR|DOD-AFRL|DOD-AFRL-RW|DOD-AFRL-AFRLDET8|DOD-USAFA|DOD-ONR|DOD-ONR-NRL|DOD-ONR-AIR|DOD-ONR-SEA|DOD-ONR-SEA-CRANE|DOD-ONR-SEA-N00178|DOD-DARPA-DSO|DOD-DARPA-IPTO|DOD-DARPA-TTO|DOD-DARPA-MTO|DOD-DARPA-BTO|DOD-DARPA-STO|DOD-AMRAA|DOD-AMC|DOD-AMC-ACCAPGN|DOD-AMC-ACCAPGADA|DOD-AMC-ACCAPGD|DOD-AMC-ACCRI|DOD-DTRA|DOD-COE-ERDC|DOD-NGIA",
+      "oppStatuses": "forecasted|posted",
+      "rows": 40,
+      "fetchDetails": true,
+      "windowDays": 240,
+      "excludeKeywords": [
+        "APEX Accelerator"
+      ]
+    },
+    "maxItems": 5,
+    "cors": true,
+    "terms": "U.S. government work; public domain. Grants.gov API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "grants-usda",
+    "name": "Grants.gov — USDA NIFA & ARS opportunities",
+    "section": "priorities",
+    "agency": "USDA",
+    "homepage": "https://www.grants.gov/search-grants?agencyCode=USDA-NIFA",
+    "type": "grants_gov",
+    "url": "https://api.grants.gov/v1/api/search2",
+    "params": {
+      "agencies": "USDA-NIFA|USDA-ARS",
+      "oppStatuses": "forecasted|posted",
+      "rows": 40,
+      "fetchDetails": true,
+      "windowDays": 365
+    },
+    "maxItems": 4,
+    "cors": true,
+    "terms": "U.S. government work; public domain. Grants.gov API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "darpa-news",
+    "name": "DARPA news (opportunity-related)",
+    "section": "priorities",
+    "agency": "DOD",
+    "homepage": "https://www.darpa.mil/news",
+    "type": "rss",
+    "url": "https://www.darpa.mil/rss.xml",
+    "params": {
+      "includeKeywords": [
+        "faculty",
+        "opportunit",
+        "solicit",
+        "proposal",
+        "baa",
+        "topics open",
+        "seeks",
+        "funding",
+        "apply",
+        "announce"
+      ],
+      "kind": "news",
+      "includeIn": "title"
+    },
+    "maxItems": 3,
+    "cors": false,
+    "terms": "U.S. government work; public domain.",
+    "enabled": true
+  },
+  {
+    "id": "nsf-funding-feed",
+    "name": "NSF new funding opportunities (RSS)",
+    "section": "priorities",
+    "agency": "NSF",
+    "homepage": "https://www.nsf.gov/funding/opportunities",
+    "type": "rss",
+    "url": "https://www.nsf.gov/rss/rss_www_funding_pgm_annc_inf.xml",
+    "params": {
+      "kind": "funding-opportunity"
+    },
+    "maxItems": 6,
+    "cors": false,
+    "terms": "U.S. government work; public domain.",
+    "enabled": false,
+    "_note": "Disabled: items carry no publication dates and duplicate grants-nsf. Enable if Grants.gov is unavailable."
+  },
+  {
+    "id": "fr-presidential",
+    "name": "Federal Register — Executive Orders & Presidential Memoranda (research-relevant)",
+    "section": "whitehouse",
+    "agency": "EOP",
+    "homepage": "https://www.federalregister.gov/presidential-documents",
+    "type": "federal_register",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "params": {
+      "conditions": {
+        "type": [
+          "PRESDOCU"
+        ],
+        "presidential_document_type": [
+          "executive_order",
+          "memorandum"
+        ]
+      },
+      "windowDays": 180,
+      "includeKeywords": [
+        "science",
+        "scientific",
+        "research",
+        "universit",
+        "college",
+        "higher education",
+        "education",
+        "student",
+        "artificial intelligence",
+        "super intelligence",
+        "quantum",
+        "technolog",
+        "innovation",
+        "grant",
+        "federal funding",
+        "financial assistance",
+        "health",
+        "vaccine",
+        "medical",
+        "biomedical",
+        "h-1b",
+        "visa",
+        "space",
+        "nuclear",
+        "cryptograph",
+        "cyber",
+        "workforce",
+        "laborator",
+        "semiconductor",
+        "critical minerals",
+        "critical materials",
+        "biotech",
+        "agricultur",
+        "contracting",
+        "regulat"
+      ],
+      "excludeKeywords": [
+        "sanction",
+        "tariff",
+        "refugee",
+        "drug transit",
+        "birth tourism",
+        "angling",
+        "hunting",
+        "lake america",
+        "diesel",
+        "committee of inquiry",
+        "trade act",
+        "outdoors"
+      ],
+      "fetchText": true,
+      "includeIn": "title"
+    },
+    "maxItems": 20,
+    "cors": true,
+    "terms": "Federal Register content is public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "wh-presidential-actions",
+    "name": "WhiteHouse.gov — Presidential Actions feed (EOs & memoranda)",
+    "section": "whitehouse",
+    "agency": "EOP",
+    "homepage": "https://www.whitehouse.gov/presidential-actions/",
+    "type": "rss",
+    "url": "https://www.whitehouse.gov/presidential-actions/feed/",
+    "params": {
+      "includeCategories": [
+        "Executive Orders",
+        "Presidential Memoranda"
+      ],
+      "includeKeywords": [
+        "science",
+        "scientific",
+        "research",
+        "universit",
+        "college",
+        "education",
+        "student",
+        "artificial intelligence",
+        "super intelligence",
+        "quantum",
+        "technolog",
+        "innovation",
+        "grant",
+        "federal funding",
+        "financial assistance",
+        "health",
+        "vaccine",
+        "disease",
+        "medical",
+        "h-1b",
+        "visa",
+        "space",
+        "nuclear",
+        "cryptograph",
+        "cyber",
+        "workforce",
+        "laborator",
+        "semiconductor",
+        "biotech",
+        "agricultur",
+        "regulat",
+        "critical material"
+      ],
+      "excludeKeywords": [
+        "sanction",
+        "tariff",
+        "refugee",
+        "drug",
+        "angling",
+        "hunting",
+        "diesel",
+        "committee of inquiry",
+        "defense production act",
+        "outdoors"
+      ],
+      "kind": "executive-order",
+      "includeIn": "title"
+    },
+    "maxItems": 10,
+    "cors": false,
+    "terms": "WhiteHouse.gov content is a U.S. government work (public domain) unless otherwise noted.",
+    "enabled": true
+  },
+  {
+    "id": "fr-ostp",
+    "name": "Federal Register — Office of Science and Technology Policy",
+    "section": "whitehouse",
+    "agency": "EOP",
+    "homepage": "https://www.federalregister.gov/agencies/science-and-technology-policy-office",
+    "type": "federal_register",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "params": {
+      "conditions": {
+        "agencies": [
+          "science-and-technology-policy-office"
+        ]
+      },
+      "windowDays": 365,
+      "excludeKeywords": [
+        "meeting",
+        "performance review board"
+      ]
+    },
+    "maxItems": 6,
+    "cors": true,
+    "terms": "Federal Register content is public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "ostp-site",
+    "name": "White House OSTP (no machine-readable feed)",
+    "section": "whitehouse",
+    "agency": "EOP",
+    "homepage": "https://www.whitehouse.gov/ostp/",
+    "type": "static",
+    "url": "https://www.whitehouse.gov/ostp/",
+    "params": {},
+    "maxItems": 0,
+    "cors": null,
+    "terms": "Link only. whitehouse.gov/ostp/feed/ returns 404 (checked).",
+    "enabled": true
+  },
+  {
+    "id": "omb-memoranda",
+    "name": "OMB memoranda (no machine-readable feed)",
+    "section": "whitehouse",
+    "agency": "OMB",
+    "homepage": "https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/",
+    "type": "static",
+    "url": "https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/",
+    "params": {},
+    "maxItems": 0,
+    "cors": null,
+    "terms": "Link only. whitehouse.gov/omb/feed/ returns 404 (checked).",
+    "enabled": true
+  },
+  {
+    "id": "fr-2cfr200",
+    "name": "Federal Register — documents amending 2 CFR 200",
+    "section": "uniform-guidance",
+    "agency": "OMB",
+    "homepage": "https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200",
+    "type": "federal_register",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "params": {
+      "conditions": {
+        "cfr": {
+          "title": "2",
+          "part": "200"
+        }
+      },
+      "windowDays": 1095
+    },
+    "maxItems": 10,
+    "cors": true,
+    "terms": "Federal Register content is public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "fr-2cfr-agency",
+    "name": "Federal Register — agency grant rules in 2 CFR (implementations of the Uniform Guidance)",
+    "section": "uniform-guidance",
+    "agency": null,
+    "homepage": "https://www.ecfr.gov/current/title-2",
+    "type": "federal_register",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "params": {
+      "conditions": {
+        "cfr": {
+          "title": "2"
+        }
+      },
+      "windowDays": 1095,
+      "excludeKeywords": [
+        "foreign assistance"
+      ],
+      "_why": "Uniform Guidance changes are infrequent, so this section looks back 3 years instead of 120 days."
+    },
+    "maxItems": 20,
+    "cors": true,
+    "terms": "Federal Register content is public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "fr-omb-grants",
+    "name": "Federal Register — OMB grants & financial-assistance guidance",
+    "section": "uniform-guidance",
+    "agency": "OMB",
+    "homepage": "https://www.federalregister.gov/agencies/management-and-budget-office",
+    "type": "federal_register",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "params": {
+      "conditions": {
+        "agencies": [
+          "management-and-budget-office"
+        ],
+        "term": "\"Uniform Administrative Requirements\" | \"Uniform Guidance\" | \"2 CFR 200\" | \"Guidance for Grants and Agreements\" | \"Federal Financial Assistance\""
+      },
+      "windowDays": 1095,
+      "excludeKeywords": [
+        "Federal Acquisition Regulation",
+        "Agenda of Federal Regulations",
+        "Information Collection",
+        "Regulatory Agenda"
+      ]
+    },
+    "maxItems": 10,
+    "cors": true,
+    "terms": "Federal Register content is public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "ecfr-2cfr200",
+    "name": "eCFR — 2 CFR Part 200 amendment history",
+    "section": "uniform-guidance",
+    "agency": "OMB",
+    "homepage": "https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200",
+    "type": "ecfr",
+    "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-2.json",
+    "params": {
+      "part": "200",
+      "windowDays": 1095
+    },
+    "maxItems": 5,
+    "cors": true,
+    "terms": "eCFR is an editorial compilation by the Office of the Federal Register; public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "nih-guide-policy",
+    "name": "NIH Guide for Grants and Contracts — policy notices & RFIs",
+    "section": "agency-notices",
+    "agency": "NIH",
+    "homepage": "https://grants.nih.gov/funding/searchguide/",
+    "type": "nih_guide",
+    "url": "https://search.grants.nih.gov/guide/api/data",
+    "params": {
+      "doctype": "NOT",
+      "perpage": 300,
+      "includeNoticeSubjects": [
+        "Policy Notice",
+        "Request for Information"
+      ],
+      "includeDocPrefixes": [
+        "NOT-OD-"
+      ],
+      "excludeKeywords": [
+        "webinar",
+        "participation",
+        "due date",
+        "early expiration",
+        "technical assistance",
+        "reissue",
+        "correction to award information"
+      ]
+    },
+    "maxItems": 10,
+    "cors": true,
+    "terms": "NIH Guide notices are U.S. government works (public domain). Search API is undocumented but public and keyless.",
+    "enabled": true
+  },
+  {
+    "id": "fr-nih",
+    "name": "Federal Register — NIH policy notices",
+    "section": "agency-notices",
+    "agency": "NIH",
+    "homepage": "https://www.federalregister.gov/agencies/national-institutes-of-health",
+    "type": "federal_register",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "params": {
+      "conditions": {
+        "agencies": [
+          "national-institutes-of-health"
+        ]
+      },
+      "windowDays": 180,
+      "perPage": 300,
+      "includeKeywords": [
+        "policy",
+        "grant",
+        "research",
+        "data",
+        "biosafety",
+        "guidance",
+        "award",
+        "funding",
+        "clinical",
+        "sharing",
+        "security",
+        "request for information",
+        "objectivity",
+        "peer review",
+        "indirect",
+        "salary"
+      ],
+      "excludeKeywords": [
+        "meeting",
+        "privacy act",
+        "exclusive",
+        "patent",
+        "licens",
+        "invention",
+        "advisory",
+        "committee",
+        "council",
+        "board",
+        "sunshine",
+        "closed",
+        "statement of organization",
+        "summary of advances",
+        "information collection",
+        "comment request",
+        "submission for omb",
+        "proposed collection"
+      ],
+      "rescueKeywords": [
+        "grant",
+        "award",
+        "disclosure",
+        "objectivity",
+        "financial assistance",
+        "research security",
+        "conflict of interest",
+        "policy",
+        "post-award",
+        "reporting"
+      ],
+      "includeIn": "title"
+    },
+    "maxItems": 6,
+    "cors": true,
+    "terms": "Federal Register content is public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "fr-nsf",
+    "name": "Federal Register — NSF notices & rules",
+    "section": "agency-notices",
+    "agency": "NSF",
+    "homepage": "https://www.federalregister.gov/agencies/national-science-foundation",
+    "type": "federal_register",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "params": {
+      "conditions": {
+        "agencies": [
+          "national-science-foundation"
+        ]
+      },
+      "windowDays": 240,
+      "excludeKeywords": [
+        "meeting",
+        "privacy act",
+        "exclusive",
+        "patent",
+        "licens",
+        "invention",
+        "advisory",
+        "committee",
+        "council",
+        "board",
+        "sunshine",
+        "antarctic",
+        "matching program",
+        "proposal review",
+        "information collection",
+        "comment request"
+      ],
+      "rescueKeywords": [
+        "proposal",
+        "award",
+        "grant",
+        "disclosure",
+        "research security",
+        "financial assistance",
+        "policy"
+      ]
+    },
+    "maxItems": 5,
+    "cors": true,
+    "terms": "Federal Register content is public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "fr-doe",
+    "name": "Federal Register — DOE financial-assistance & research notices",
+    "section": "agency-notices",
+    "agency": "DOE",
+    "homepage": "https://www.federalregister.gov/agencies/energy-department",
+    "type": "federal_register",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "params": {
+      "conditions": {
+        "agencies": [
+          "energy-department"
+        ]
+      },
+      "windowDays": 240,
+      "perPage": 1000,
+      "excludeAgencySlugs": [
+        "federal-energy-regulatory-commission",
+        "bonneville-power-administration",
+        "southwestern-power-administration",
+        "western-area-power-administration",
+        "southeastern-power-administration"
+      ],
+      "includeKeywords": [
+        "financial assistance",
+        "research",
+        "science",
+        "scientific",
+        "grant",
+        "cooperative agreement",
+        "university",
+        "national laborator",
+        "conflict of interest",
+        "foreign",
+        "artificial intelligence",
+        "request for information",
+        "funding"
+      ],
+      "excludeKeywords": [
+        "meeting",
+        "privacy act",
+        "exclusive",
+        "patent",
+        "licens",
+        "invention",
+        "advisory",
+        "committee",
+        "council",
+        "board",
+        "sunshine",
+        "liquefied natural gas",
+        "lng",
+        "export",
+        "filing",
+        "energy conservation program",
+        "test procedure",
+        "efficiency standards",
+        "critical material list",
+        "bulk-power",
+        "information collection",
+        "savannah river",
+        "transmit electric"
+      ],
+      "rescueKeywords": [
+        "financial assistance",
+        "grant",
+        "conflict of interest"
+      ],
+      "includeIn": "title"
+    },
+    "maxItems": 5,
+    "cors": true,
+    "terms": "Federal Register content is public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "fr-dod",
+    "name": "Federal Register — DOD research & assistance notices",
+    "section": "agency-notices",
+    "agency": "DOD",
+    "homepage": "https://www.federalregister.gov/agencies/defense-department",
+    "type": "federal_register",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "params": {
+      "conditions": {
+        "agencies": [
+          "defense-department"
+        ]
+      },
+      "windowDays": 240,
+      "perPage": 1000,
+      "includeKeywords": [
+        "research",
+        "universit",
+        "grant",
+        "financial assistance",
+        "cooperative agreement",
+        "darpa",
+        "nondiscrimination in federally assisted",
+        "foreign",
+        "cybersecurity",
+        "controlled unclassified",
+        "fundamental research",
+        "education program"
+      ],
+      "excludeKeywords": [
+        "meeting",
+        "privacy act",
+        "exclusive",
+        "patent",
+        "licens",
+        "invention",
+        "advisory",
+        "committee",
+        "council",
+        "board",
+        "sunshine",
+        "arms sales",
+        "per diem",
+        "environmental",
+        "water resources",
+        "real property",
+        "personnel demonstration",
+        "federal acquisition regulation",
+        "information collection",
+        "comment request"
+      ],
+      "rescueKeywords": [
+        "grant",
+        "financial assistance",
+        "research security",
+        "fundamental research"
+      ],
+      "includeIn": "title"
+    },
+    "maxItems": 5,
+    "cors": true,
+    "terms": "Federal Register content is public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "fr-usda",
+    "name": "Federal Register — USDA research, NIFA & financial-assistance notices",
+    "section": "agency-notices",
+    "agency": "USDA",
+    "homepage": "https://www.federalregister.gov/agencies/agriculture-department",
+    "type": "federal_register",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "params": {
+      "conditions": {
+        "agencies": [
+          "agriculture-department"
+        ]
+      },
+      "windowDays": 240,
+      "perPage": 1000,
+      "includeKeywords": [
+        "research",
+        "national institute of food and agriculture",
+        "nifa",
+        "agricultural research service",
+        "land-grant",
+        "scientific",
+        "competitive grants",
+        "uniform administrative",
+        "nondiscrimination in federally assisted"
+      ],
+      "excludeKeywords": [
+        "meeting",
+        "privacy act",
+        "exclusive",
+        "patent",
+        "licens",
+        "invention",
+        "advisory",
+        "committee",
+        "council",
+        "board",
+        "sunshine",
+        "research and promotion",
+        "promotion",
+        "assessment",
+        "nonregulated",
+        "9 cfr",
+        "marketing order",
+        "grown in",
+        "information collection",
+        "comment request",
+        "submission for omb",
+        "memberships"
+      ],
+      "rescueKeywords": [
+        "financial assistance",
+        "competitive grants",
+        "uniform administrative"
+      ],
+      "includeIn": "title"
+    },
+    "maxItems": 5,
+    "cors": true,
+    "terms": "Federal Register content is public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "fr-nifa",
+    "name": "Federal Register — USDA NIFA & ARS notices (grant forms and reporting)",
+    "section": "agency-notices",
+    "agency": "USDA",
+    "homepage": "https://www.federalregister.gov/agencies/national-institute-of-food-and-agriculture",
+    "type": "federal_register",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "params": {
+      "conditions": {
+        "agencies": [
+          "national-institute-of-food-and-agriculture",
+          "agricultural-research-service"
+        ]
+      },
+      "windowDays": 365,
+      "_why": "NIFA publishes little in the Federal Register; almost all of it is renewal of its grant application/reporting forms, which is grants policy, so no keyword filter and a 1-year window."
+    },
+    "maxItems": 4,
+    "cors": true,
+    "terms": "Federal Register content is public domain; API is keyless.",
+    "enabled": true
+  },
+  {
+    "id": "nsf-news",
+    "name": "NSF news (policy & funding announcements)",
+    "section": "agency-notices",
+    "agency": "NSF",
+    "homepage": "https://www.nsf.gov/news",
+    "type": "rss",
+    "url": "https://www.nsf.gov/rss/rss_www_news.xml",
+    "params": {
+      "includeKeywords": [
+        "policy",
+        "indirect",
+        "proposal",
+        "award",
+        "funding",
+        "grant",
+        "guide",
+        "pappg",
+        "security",
+        "announces",
+        "invest",
+        "budget",
+        "restructur",
+        "reorganiz",
+        "priorit"
+      ],
+      "excludeKeywords": [
+        "podcast"
+      ],
+      "kind": "news",
+      "includeIn": "title"
+    },
+    "maxItems": 4,
+    "cors": false,
+    "terms": "U.S. government work; public domain.",
+    "enabled": true
+  },
+  {
+    "id": "doe-news",
+    "name": "Energy.gov news (science & research funding)",
+    "section": "agency-notices",
+    "agency": "DOE",
+    "homepage": "https://www.energy.gov/newsroom",
+    "type": "rss",
+    "url": "https://www.energy.gov/rss",
+    "params": {
+      "includeKeywords": [
+        "science",
+        "research",
+        "universit",
+        "funding opportunit",
+        "grant",
+        "national laborator",
+        "genesis",
+        "artificial intelligence",
+        "quantum",
+        "fusion",
+        "supercomput"
+      ],
+      "kind": "news",
+      "includeIn": "title"
+    },
+    "maxItems": 3,
+    "cors": false,
+    "terms": "U.S. government work; public domain.",
+    "enabled": true
+  },
+  {
+    "id": "dod-news",
+    "name": "War.gov / Defense.gov news (research-related)",
+    "section": "agency-notices",
+    "agency": "DOD",
+    "homepage": "https://www.war.gov/News/",
+    "type": "rss",
+    "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=40",
+    "params": {
+      "includeKeywords": [
+        "research",
+        "universit",
+        "scien",
+        "grant",
+        "laborator",
+        "darpa"
+      ],
+      "kind": "news",
+      "includeIn": "title"
+    },
+    "maxItems": 3,
+    "cors": true,
+    "terms": "U.S. government work; public domain unless marked.",
+    "enabled": true
+  },
+  {
+    "id": "nifa-news",
+    "name": "USDA NIFA news (RSS)",
+    "section": "agency-notices",
+    "agency": "USDA",
+    "homepage": "https://www.nifa.usda.gov/about-nifa/press-releases",
+    "type": "rss",
+    "url": "https://www.nifa.usda.gov/rss.xml",
+    "params": {
+      "kind": "news",
+      "retries": 1,
+      "timeout": 20
+    },
+    "maxItems": 6,
+    "cors": false,
+    "terms": "U.S. government work; public domain. Note: nifa.usda.gov consistently stalls automated requests after the TLS handshake from this network (tested with several user agents, HTTP/1.1 and HTTP/2, 45 s timeouts); one retry is configured. NIFA funding is still covered by grants-usda and fr-nifa.",
+    "enabled": true
+  },
+  {
+    "id": "doe-sc-site",
+    "name": "DOE Office of Science — funding & policy (no machine-readable feed)",
+    "section": "agency-notices",
+    "agency": "DOE",
+    "homepage": "https://science.osti.gov/grants",
+    "type": "static",
+    "url": "https://science.osti.gov/grants",
+    "params": {},
+    "maxItems": 0,
+    "cors": null,
+    "terms": "Link only. science.osti.gov/rss returns an HTML page, not a feed (checked).",
+    "enabled": true
+  },
+  {
+    "id": "dod-basic-research",
+    "name": "DOD Basic Research Office (no working feed)",
+    "section": "agency-notices",
+    "agency": "DOD",
+    "homepage": "https://basicresearch.defense.gov/",
+    "type": "static",
+    "url": "https://basicresearch.defense.gov/",
+    "params": {},
+    "maxItems": 0,
+    "cors": null,
+    "terms": "Link only. The site's ArticleCS RSS endpoint returns an empty body (checked).",
+    "enabled": true
+  }
+]

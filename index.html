@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Federal Funding Newsboard (prototype)</title>
+  <meta name="description" content="A weekly board of federal research funding changes for University of Mississippi researchers and grants staff. Unofficial prototype.">
+  <meta name="theme-color" content="#142142">
+  <link rel="alternate" type="application/atom+xml" title="Federal Funding Newsboard updates" href="feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600..900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="assets/styles.css?v=12">
+</head>
+<body>
+  <a class="skip-link" href="#main" id="skip-link">Skip to main content</a>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <div class="brand">
+        <a class="brand__title" href="#/">Federal Funding Newsboard</a>
+        <p class="brand__org">Office for Research and Economic Development · University of Mississippi</p>
+        <nav class="views" aria-label="Ways to read the board">
+          <ul class="views__list">
+            <li><a href="#/brief" data-view="brief">Brief</a></li>
+            <li><a href="#/" data-view="full">Full board</a></li>
+            <li><a href="#/me" data-view="me">For me</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="masthead__meta">
+        <p class="proto-flag"><span class="proto-flag__tag">Prototype</span> Not an official University publication</p>
+        <p class="stamp" id="stamp">Loading the board…</p>
+        <p class="how-link"><a href="#/how" data-route="how">How to use this</a></p>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Main">
+      <div class="wrap nav__inner">
+        <button type="button" class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-lists">Menu</button>
+        <div class="nav__lists" id="nav-lists">
+          <ul class="nav__list nav__list--sections" aria-label="Sections">
+            <li><a href="#/" data-route="front">Front page</a></li>
+            <li><a href="#/section/priorities" data-route="section/priorities">Agency priorities</a></li>
+            <li><a href="#/section/whitehouse" data-route="section/whitehouse">White House</a></li>
+            <li><a href="#/section/uniform-guidance" data-route="section/uniform-guidance">Uniform Guidance</a></li>
+            <li><a href="#/section/agency-notices" data-route="section/agency-notices">Agency notices</a></li>
+            <li><a href="#/section/others" data-route="section/others">What others say</a></li>
+          </ul>
+          <ul class="nav__list nav__list--tools" aria-label="Tools">
+            <li><a href="#/ask" data-route="ask">Ask the board</a></li>
+            <li><a href="#/briefing" data-route="briefing">My briefing <span class="nav__count" id="pin-count"></span></a></li>
+            <li><a href="#/alerts" data-route="alerts">Get alerts</a></li>
+            <li><a href="#/settings" data-route="settings">Keep it current</a></li>
+            <li><a href="#/about" data-route="about">Sources and method</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="ticker" id="ticker" aria-labelledby="ticker-label" hidden>
+    <div class="wrap ticker__inner">
+      <h2 class="ticker__label" id="ticker-label">Last updated</h2>
+      <div class="ticker__viewport" id="ticker-viewport">
+        <div class="ticker__track" id="ticker-track"></div>
+      </div>
+      <button type="button" class="ticker__btn" id="ticker-btn">Pause</button>
+    </div>
+  </section>
+
+  <div class="bg-status" id="bg-status" role="status" aria-live="polite"></div>
+
+  <main id="main" tabindex="-1">
+    <div class="wrap" id="view">
+      <noscript>
+        <p class="notice">This board needs JavaScript to show the news. You can still read the raw data in <a href="data/board.json">data/board.json</a>.</p>
+      </noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p class="site-footer__name">Federal Funding Newsboard</p>
+      <p>Idea: Liz Williamson, Office for Research and Economic Development. Built in The Grove Lab by Marc Watkins.</p>
+      <p><strong>Prototype only — verify everything against the linked source.</strong></p>
+      <p class="site-footer__links"><a href="#/how">How to use this</a> <a href="#/about">Sources and method</a> <a href="#/settings">Source health</a> <a href="feed.xml">Atom feed</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/util.js?v=2" defer></script>
+  <script src="assets/search.js?v=2" defer></script>
+  <script src="assets/refresh-client.js?v=4" defer></script>
+  <script src="assets/reading.js?v=6" defer></script>
+  <script src="assets/howto.js?v=2" defer></script>
+  <script src="assets/app.js?v=17" defer></script>
+</body>
+</html>
